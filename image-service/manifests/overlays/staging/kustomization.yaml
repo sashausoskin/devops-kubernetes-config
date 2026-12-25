@@ -8,4 +8,4 @@ resources:
 images:
 - name: IMAGE_VER
   newName: sashausoskin/image-service
-  newTag: deaf739304ec243b252a39c96ac6bf07f52f505e
+  newTag: 5bb8cb67ac7d54b08fe64b234dcf543f53193413
