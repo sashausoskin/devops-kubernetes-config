@@ -10,4 +10,4 @@ patches:
 images:
 - name: IMAGE_VER
   newName: sashausoskin/todo-broadcaster
-  newTag: 5bb8cb67ac7d54b08fe64b234dcf543f53193413
+  newTag: ee8e48f62e5573a0416fe71fc7721afd36412af2
