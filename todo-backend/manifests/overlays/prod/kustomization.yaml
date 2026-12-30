@@ -10,4 +10,4 @@ resources:
 images:
 - name: IMAGE_VER
   newName: sashausoskin/todo-backend
-  newTag: ee8e48f62e5573a0416fe71fc7721afd36412af2
+  newTag: 48cef37915f8798956ecb53e34e67aad70853f8e
